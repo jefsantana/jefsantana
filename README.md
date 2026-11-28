@@ -39,10 +39,6 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 </tr>
 </table>
 
-```yaml
-
-```
-
 <br/>
 
 <h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
