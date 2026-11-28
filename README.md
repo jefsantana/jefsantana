@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:7aa2f7,100:24243e&height=120&section=header" width="100%" alt="" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:7aa2f7,100:24243e&height=100&section=header" width="100%" alt="" />
 <h1>Jeferson Santana</h1>
 
 <a href="https://www.linkedin.com/in/jeferson-santana-machado/"><img src="https://img.shields.io/badge/Analista%20de%20Testes%20QA-0f0c29?style=for-the-badge&logo=testinglibrary&logoColor=7aa2f7" alt="Analista de Testes QA" /></a>
@@ -16,11 +15,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="34" alt="GitHub" title="GitHub" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=jefsantana&style=flat-square&color=7aa2f7&label=visitas+no+perfil" alt="Visitas no perfil" />
-
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
 <h3><img src="assets/ic-sobre.svg" height="26" align="absmiddle" alt="" />&nbsp; Sobre mim</h3>
 
@@ -168,6 +163,10 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 <h3><img src="assets/ic-chat.svg" height="26" align="absmiddle" alt="" />&nbsp; Vamos conversar?</h3>
 
 Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">LinkedIn</a> ou no <a href="https://www.instagram.com/jefsantanaofc/">Instagram</a> — pergunte-me sobre qualquer coisa.
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=jefsantana&style=for-the-badge&color=0f0c29&label=VISITAS%20NO%20PERFIL" alt="Visitas no perfil" />
 
 <br/>
 
