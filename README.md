@@ -55,7 +55,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <h3><img src="assets/ic-tech.svg" height="26" align="absmiddle" alt="" />&nbsp; Tecnologias e ferramentas</h3>
 
-<b>⚙️ Automação &amp; Testes</b>
+<b><img src="assets/ic-gr-automacao.svg" height="20" align="absmiddle" alt="" />&nbsp; Automação &amp; Testes</b>
 
 <a href="https://www.cypress.io" target="_blank" title="Cypress"><img src="https://skillicons.dev/icons?i=cypress&theme=dark" height="44" alt="Cypress" title="Cypress" /></a>
 &nbsp;&nbsp;
@@ -83,7 +83,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<b>🗄️ Dados &amp; Integrações</b>
+<b><img src="assets/ic-gr-dados.svg" height="20" align="absmiddle" alt="" />&nbsp; Dados &amp; Integrações</b>
 
 <a href="https://www.oracle.com/database" target="_blank" title="Oracle SQL"><img src="https://go-skill-icons.vercel.app/api/icons?i=oracle" height="44" alt="Oracle SQL" title="Oracle SQL" /></a>
 &nbsp;&nbsp;
@@ -95,7 +95,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<b>📌 Gestão &amp; Processos</b>
+<b><img src="assets/ic-gr-gestao.svg" height="20" align="absmiddle" alt="" />&nbsp; Gestão &amp; Processos</b>
 
 <a href="https://www.atlassian.com/software/jira" target="_blank" title="Jira"><img src="https://go-skill-icons.vercel.app/api/icons?i=jira" height="44" alt="Jira" title="Jira" /></a>
 &nbsp;&nbsp;
@@ -111,7 +111,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<b>💻 Desenvolvimento</b>
+<b><img src="assets/ic-gr-dev.svg" height="20" align="absmiddle" alt="" />&nbsp; Desenvolvimento</b>
 
 <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" height="44" alt="JavaScript" title="JavaScript" /></a>
 &nbsp;&nbsp;
@@ -135,13 +135,13 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
-<h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
+<h3><img src="assets/ic-formacao.svg" height="26" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
 
-- 🎓 **Tecnologia em Análise e Desenvolvimento de Sistemas** — FASUL Educacional *(2024 – 2027)*
-- 💻 **Desenvolvimento Full Stack** — Dev Club *(2025 – 2026)*: HTML, CSS, JavaScript, React, Node.js, API REST, banco de dados e Git
-- 🤖 **Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes** — DIO
-- 🧠 **De Quem Usa IA a Quem Constrói com IA** — DIO
-- 📜 **+50 certificados** em QA, automação, IA e desenvolvimento — [ver no LinkedIn](https://www.linkedin.com/in/jeferson-santana-machado/details/certifications/) · [perfil DIO](https://www.dio.me/users/jefersonsm_js)
+- <img src="assets/ic-fm-graduacao.svg" height="18" align="absmiddle" alt="" /> **Tecnologia em Análise e Desenvolvimento de Sistemas** — FASUL Educacional *(2024 – 2027)*
+- <img src="assets/ic-fm-fullstack.svg" height="18" align="absmiddle" alt="" /> **Desenvolvimento Full Stack** — Dev Club *(2025 – 2026)*: HTML, CSS, JavaScript, React, Node.js, API REST, banco de dados e Git
+- <img src="assets/ic-fm-ia.svg" height="18" align="absmiddle" alt="" /> **Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes** — DIO
+- <img src="assets/ic-fm-constroi.svg" height="18" align="absmiddle" alt="" /> **De Quem Usa IA a Quem Constrói com IA** — DIO
+- <img src="assets/ic-fm-certificado.svg" height="18" align="absmiddle" alt="" /> **+50 certificados** em QA, automação, IA e desenvolvimento — [ver no LinkedIn](https://www.linkedin.com/in/jeferson-santana-machado/details/certifications/) · [perfil DIO](https://www.dio.me/users/jefersonsm_js)
 
 <br/>
 
