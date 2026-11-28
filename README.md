@@ -38,14 +38,14 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
-- **🤖 Automação com IA** — Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
-- **📝 BDD / Gherkin** — Escrita de cenários e implementação dos steps de automação.
-- **🔌 APIs & Dados** — Testes de APIs REST com Postman e validação de dados com Oracle SQL.
-- **🗂️ Cenários e massas de dados** — Criação de cenários, casos de teste e massas de dados para fluxos críticos.
-- **🔗 Integrações** — Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.
-- **🧪 Testes manuais** — Funcionais, regressivos e exploratórios em Web e Mobile.
-- **📋 Gestão de qualidade** — Casos de teste, execuções e defeitos no Octane e no Jira.
-- **🔍 Análise de requisitos** — Apoio na análise de requisitos, antecipando riscos e inconsistências.
+- <img src="assets/ic-dd-ia.svg" height="18" align="absmiddle" alt="" /> **Automação com IA** — Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
+- <img src="assets/ic-dd-bdd.svg" height="18" align="absmiddle" alt="" /> **BDD / Gherkin** — Escrita de cenários e implementação dos steps de automação.
+- <img src="assets/ic-dd-api.svg" height="18" align="absmiddle" alt="" /> **APIs & Dados** — Testes de APIs REST com Postman e validação de dados com Oracle SQL.
+- <img src="assets/ic-dd-dados.svg" height="18" align="absmiddle" alt="" /> **Cenários e massas de dados** — Criação de cenários, casos de teste e massas de dados para fluxos críticos.
+- <img src="assets/ic-dd-integra.svg" height="18" align="absmiddle" alt="" /> **Integrações** — Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.
+- <img src="assets/ic-dd-manual.svg" height="18" align="absmiddle" alt="" /> **Testes manuais** — Funcionais, regressivos e exploratórios em Web e Mobile.
+- <img src="assets/ic-dd-gestao.svg" height="18" align="absmiddle" alt="" /> **Gestão de qualidade** — Casos de teste, execuções e defeitos no Octane e no Jira.
+- <img src="assets/ic-dd-requisitos.svg" height="18" align="absmiddle" alt="" /> **Análise de requisitos** — Apoio na análise de requisitos, antecipando riscos e inconsistências.
 
 <br/>
 
@@ -55,7 +55,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <h3><img src="assets/ic-tech.svg" height="26" align="absmiddle" alt="" />&nbsp; Tecnologias e ferramentas</h3>
 
-<b>🤖 Automação &amp; Testes</b>
+<b>⚙️ Automação &amp; Testes</b>
 
 <a href="https://www.cypress.io" target="_blank" title="Cypress"><img src="https://skillicons.dev/icons?i=cypress&theme=dark" height="44" alt="Cypress" title="Cypress" /></a>
 &nbsp;&nbsp;
@@ -83,7 +83,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<b>🔗 Dados &amp; Integrações</b>
+<b>🗄️ Dados &amp; Integrações</b>
 
 <a href="https://www.oracle.com/database" target="_blank" title="Oracle SQL"><img src="https://go-skill-icons.vercel.app/api/icons?i=oracle" height="44" alt="Oracle SQL" title="Oracle SQL" /></a>
 &nbsp;&nbsp;
@@ -95,7 +95,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<b>📋 Gestão &amp; Processos</b>
+<b>📌 Gestão &amp; Processos</b>
 
 <a href="https://www.atlassian.com/software/jira" target="_blank" title="Jira"><img src="https://go-skill-icons.vercel.app/api/icons?i=jira" height="44" alt="Jira" title="Jira" /></a>
 &nbsp;&nbsp;
