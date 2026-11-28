@@ -10,8 +10,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="52" alt="GitHub" title="GitHub" /></a>
 
-<sub>📍 Uberlândia-MG, Brasil&nbsp;&nbsp;·&nbsp;&nbsp;💼 Remoto / Híbrido&nbsp;&nbsp;·&nbsp;&nbsp;🧪 2+ anos em QA&nbsp;&nbsp;·&nbsp;&nbsp;🛡️ 10+ anos em gestão de riscos e processos</sub>
-
 </div>
 
 <br/>
@@ -43,6 +41,8 @@ projeto:   Vivo — app Vivo+ e sistemas integrados
 foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
 ```
 
+<sub>📍 Uberlândia-MG, Brasil&nbsp;&nbsp;·&nbsp;&nbsp;💼 Remoto / Híbrido&nbsp;&nbsp;·&nbsp;&nbsp;🧪 2+ anos em QA&nbsp;&nbsp;·&nbsp;&nbsp;🛡️ 10+ anos em gestão de riscos e processos</sub>
+
 <br/>
 
 <h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
@@ -60,6 +60,9 @@ Escrita de cenários e implementação dos steps de automação.
 **🔌 APIs & Dados**<br/>
 Testes de APIs REST com Postman e validação de dados com Oracle SQL.
 
+**🗂️ Cenários e massas de dados**<br/>
+Criação de cenários, casos de teste e massas de dados para fluxos críticos.
+
 </td>
 <td width="50%" valign="top">
 
@@ -71,6 +74,9 @@ Funcionais, regressivos e exploratórios em Web e Mobile.
 
 **📋 Gestão de qualidade**<br/>
 Casos de teste, execuções e defeitos no Octane e no Jira.
+
+**🔍 Análise de requisitos**<br/>
+Apoio na análise de requisitos, antecipando riscos e inconsistências.
 
 </td>
 </tr>
@@ -161,53 +167,6 @@ Casos de teste, execuções e defeitos no Octane e no Jira.
 </div>
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
-
-<h3><img src="assets/ic-skills.svg" height="26" align="absmiddle" alt="" />&nbsp; Projetos em destaque</h3>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🧪 [Automação de testes com Cypress — OrangeHRM](https://github.com/jefsantana/aula-cypress-mentoria)**<br/>
-Testes E2E e de API REST com Cypress: Page Objects, `cy.session`, massa em fixtures, relatório mochawesome e **CI no GitHub Actions** rodando a cada push e PR.
-
-<sub>Cypress · JavaScript · Mochawesome · GitHub Actions</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**🏎️ [Fórmula 1 Racing](https://github.com/jefsantana/Formula1)** — [ver online](https://jefsantana.github.io/Formula1/)<br/>
-Portal responsivo da temporada de F1, com hero section, equipes, pilotos e foco em UI/UX e CSS bem organizado.
-
-<sub>HTML5 · CSS3 · GitHub Pages</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**💱 [Conversor de Moedas](https://github.com/jefsantana/Conversor-de-Moedas)** — [ver online](https://jefsantana.github.io/Conversor-de-Moedas/)<br/>
-Converte BRL para USD, EUR e GBP com manipulação de DOM, eventos e formatação por país com `Intl.NumberFormat`.
-
-<sub>JavaScript · HTML5 · CSS3</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**🚗 [JSCar](https://github.com/jefsantana/JSCar)** — [ver online](https://jefsantana.github.io/JSCar/)<br/>
-Primeiro projeto da minha jornada em desenvolvimento: página da Porsche feita com HTML e CSS, publicada no GitHub Pages.
-
-<sub>HTML5 · CSS3 · GitHub Pages</sub>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
 <h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
 
