@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jeferson%20Santana&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Analista%20de%20Testes%20QA%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20BDD%20e%20APIs&descSize=16&descAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=Jeferson%20Santana&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=Analista%20de%20Testes%20QA%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20BDD%20e%20APIs&descSize=14&descAlignY=58" width="100%" />
 
 <a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="52" alt="LinkedIn" title="LinkedIn" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -41,15 +41,13 @@ projeto:   Vivo — app Vivo+ e sistemas integrados
 foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
 ```
 
-<sub>📍 Uberlândia-MG, Brasil&nbsp;&nbsp;·&nbsp;&nbsp;💼 Remoto / Híbrido&nbsp;&nbsp;·&nbsp;&nbsp;🧪 2+ anos em QA&nbsp;&nbsp;·&nbsp;&nbsp;🛡️ 10+ anos em gestão de riscos e processos</sub>
-
 <br/>
 
 <h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 **🤖 Automação com IA**<br/>
 Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
@@ -62,9 +60,6 @@ Testes de APIs REST com Postman e validação de dados com Oracle SQL.
 
 **🗂️ Cenários e massas de dados**<br/>
 Criação de cenários, casos de teste e massas de dados para fluxos críticos.
-
-</td>
-<td width="50%" valign="top">
 
 **🔗 Integrações**<br/>
 Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.
@@ -167,6 +162,8 @@ Apoio na análise de requisitos, antecipando riscos e inconsistências.
 </div>
 
 <br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
 <h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
 
