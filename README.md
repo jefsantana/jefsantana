@@ -173,6 +173,6 @@ Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">Link
 
 <i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses 4:13</b>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,30:7aa2f7,65:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
 
 </div>
