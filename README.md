@@ -56,7 +56,9 @@ foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
 <sub><b>🔗 Integrações</b><br/>Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.</sub><br/><br/>
 <sub><b>🧪 Testes manuais</b><br/>Funcionais, regressivos e exploratórios em Web e Mobile.</sub><br/><br/>
 <sub><b>📋 Gestão de qualidade</b><br/>Casos de teste, execuções e defeitos no Octane e no Jira.</sub><br/><br/>
-<sub><b>🔍 Análise de requisitos</b><br/>Apoio na análise de requisitos, antecipando riscos e inconsistências.</sub><br/><br/>
+<sub><b>🔍 Análise de requisitos</b><br/>Apoio na análise de requisitos, antecipando riscos e inconsistências.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=1" width="870" alt="" />
 
 </td>
 </tr>
