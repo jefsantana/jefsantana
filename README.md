@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jeferson%20Santana&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=QA%20Engineer%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20Qualidade%20de%20Software&descSize=16&descAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jeferson%20Santana&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Analista%20de%20Testes%20QA%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20BDD%20e%20APIs&descSize=16&descAlignY=55" width="100%" />
 
 <a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="52" alt="LinkedIn" title="LinkedIn" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -9,6 +9,8 @@
 <a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="52" alt="Gmail" title="Gmail" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="52" alt="GitHub" title="GitHub" /></a>
+
+<sub>📍 Uberlândia-MG, Brasil&nbsp;&nbsp;·&nbsp;&nbsp;💼 Remoto / Híbrido&nbsp;&nbsp;·&nbsp;&nbsp;🧪 2+ anos em QA&nbsp;&nbsp;·&nbsp;&nbsp;🛡️ 10+ anos em gestão de riscos e processos</sub>
 
 </div>
 
@@ -25,9 +27,9 @@
 </td>
 <td valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=QA+Engineer+na+NTT+DATA+%7C+projeto+Vivo;Automa%C3%A7%C3%A3o+de+testes+com+IA%2C+BDD+e+APIs;Transformando+ideias+em+c%C3%B3digo+%E2%9A%A1" alt="Sobre mim" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA+%7C+projeto+Vivo;Automa%C3%A7%C3%A3o+de+testes+com+IA%2C+BDD+e+APIs;Transformando+ideias+em+c%C3%B3digo+%E2%9A%A1" alt="Sobre mim" />
 
-Transformo ideias em soluções através do código. Atuo com <b>automação de testes</b>, <b>testes de API e Mobile com IA</b> e <b>garantia de qualidade em ambiente ágil</b>. Este é o espaço onde a imaginação e a criatividade se tornam código.
+Transformo ideias em soluções através do código. Atuo com <b>automação de testes</b>, <b>testes de API e Mobile com IA</b> e <b>garantia de qualidade em ambiente ágil</b>. Antes da tecnologia, foram mais de 10 anos liderando equipes em gestão de riscos e processos — bagagem que hoje me ajuda a enxergar qualidade além do código.
 
 </td>
 </tr>
@@ -35,7 +37,7 @@ Transformo ideias em soluções através do código. Atuo com <b>automação de 
 
 ```yaml
 nome:      Jeferson Santana
-cargo:     QA Engineer
+cargo:     Analista de Testes QA
 empresa:   NTT DATA Europe & Latam
 projeto:   Vivo — app Vivo+ e sistemas integrados
 foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
@@ -94,6 +96,8 @@ Casos de teste, execuções e defeitos no Octane e no Jira.
 &nbsp;&nbsp;
 <a href="https://www.postman.com" target="_blank" title="Postman"><img src="https://skillicons.dev/icons?i=postman&theme=dark" height="44" alt="Postman" title="Postman" /></a>
 &nbsp;&nbsp;
+<a href="https://github.com/features/actions" target="_blank" title="GitHub Actions (CI)"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="44" alt="GitHub Actions (CI)" title="GitHub Actions (CI)" /></a>
+&nbsp;&nbsp;
 <a href="https://claude.ai" target="_blank" title="Claude"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude" height="44" alt="Claude" title="Claude" /></a>
 &nbsp;&nbsp;
 <a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot"><img src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot" height="44" alt="GitHub Copilot" title="GitHub Copilot" /></a>
@@ -104,7 +108,7 @@ Casos de teste, execuções e defeitos no Octane e no Jira.
 &nbsp;&nbsp;
 <a href="https://modelcontextprotocol.io" target="_blank" title="MCP (Model Context Protocol)"><img src="assets/ic-mcp.svg" height="44" alt="MCP (Model Context Protocol)" title="MCP (Model Context Protocol)" /></a>
 
-<sub>Cypress&nbsp;&nbsp;·&nbsp;&nbsp;Selenium&nbsp;&nbsp;·&nbsp;&nbsp;Appium&nbsp;&nbsp;·&nbsp;&nbsp;Cucumber (BDD / Gherkin)&nbsp;&nbsp;·&nbsp;&nbsp;Postman&nbsp;&nbsp;·&nbsp;&nbsp;Claude&nbsp;&nbsp;·&nbsp;&nbsp;GitHub Copilot&nbsp;&nbsp;·&nbsp;&nbsp;Skills&nbsp;&nbsp;·&nbsp;&nbsp;Agentes de IA&nbsp;&nbsp;·&nbsp;&nbsp;MCP</sub>
+<sub>Cypress&nbsp;&nbsp;·&nbsp;&nbsp;Selenium&nbsp;&nbsp;·&nbsp;&nbsp;Appium&nbsp;&nbsp;·&nbsp;&nbsp;Cucumber (BDD / Gherkin)&nbsp;&nbsp;·&nbsp;&nbsp;Postman&nbsp;&nbsp;·&nbsp;&nbsp;GitHub Actions&nbsp;&nbsp;·&nbsp;&nbsp;Claude&nbsp;&nbsp;·&nbsp;&nbsp;GitHub Copilot&nbsp;&nbsp;·&nbsp;&nbsp;Skills&nbsp;&nbsp;·&nbsp;&nbsp;Agentes de IA&nbsp;&nbsp;·&nbsp;&nbsp;MCP</sub>
 
 <br/>
 
@@ -155,6 +159,63 @@ Casos de teste, execuções e defeitos no Octane e no Jira.
 <sub>JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Node.js&nbsp;&nbsp;·&nbsp;&nbsp;HTML5&nbsp;&nbsp;·&nbsp;&nbsp;CSS3&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;GitHub&nbsp;&nbsp;·&nbsp;&nbsp;VS Code</sub>
 
 </div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
+
+<h3><img src="assets/ic-skills.svg" height="26" align="absmiddle" alt="" />&nbsp; Projetos em destaque</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧪 [Automação de testes com Cypress — OrangeHRM](https://github.com/jefsantana/aula-cypress-mentoria)**<br/>
+Testes E2E e de API REST com Cypress: Page Objects, `cy.session`, massa em fixtures, relatório mochawesome e **CI no GitHub Actions** rodando a cada push e PR.
+
+<sub>Cypress · JavaScript · Mochawesome · GitHub Actions</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🏎️ [Fórmula 1 Racing](https://github.com/jefsantana/Formula1)** — [ver online](https://jefsantana.github.io/Formula1/)<br/>
+Portal responsivo da temporada de F1, com hero section, equipes, pilotos e foco em UI/UX e CSS bem organizado.
+
+<sub>HTML5 · CSS3 · GitHub Pages</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**💱 [Conversor de Moedas](https://github.com/jefsantana/Conversor-de-Moedas)** — [ver online](https://jefsantana.github.io/Conversor-de-Moedas/)<br/>
+Converte BRL para USD, EUR e GBP com manipulação de DOM, eventos e formatação por país com `Intl.NumberFormat`.
+
+<sub>JavaScript · HTML5 · CSS3</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**🚗 [JSCar](https://github.com/jefsantana/JSCar)** — [ver online](https://jefsantana.github.io/JSCar/)<br/>
+Primeiro projeto da minha jornada em desenvolvimento: página da Porsche feita com HTML e CSS, publicada no GitHub Pages.
+
+<sub>HTML5 · CSS3 · GitHub Pages</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
+
+<h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
+
+- 🎓 **Tecnologia em Análise e Desenvolvimento de Sistemas** — FASUL Educacional *(2024 – 2027)*
+- 💻 **Desenvolvimento Full Stack** — Dev Club *(2025 – 2026)*: HTML, CSS, JavaScript, React, Node.js, API REST, banco de dados e Git
+- 🤖 **Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes** — DIO
+- 🧠 **De Quem Usa IA a Quem Constrói com IA** — DIO
+- 📜 **+50 certificados** em QA, automação, IA e desenvolvimento — [ver no LinkedIn](https://www.linkedin.com/in/jeferson-santana-machado/details/certifications/) · [perfil DIO](https://www.dio.me/users/jefersonsm_js)
 
 <br/>
 
