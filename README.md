@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=130&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:7aa2f7,100:24243e&height=120&section=header" width="100%" alt="" />
 
 <h1>Jeferson Santana</h1>
 
-<p><b>Analista de Testes QA</b> &nbsp;·&nbsp; Automação com IA &nbsp;·&nbsp; BDD e APIs</p>
+<a href="https://www.linkedin.com/in/jeferson-santana-machado/"><img src="https://img.shields.io/badge/Analista%20de%20Testes%20QA-0f0c29?style=for-the-badge&logo=testinglibrary&logoColor=7aa2f7" alt="Analista de Testes QA" /></a>
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20com%20IA-0f0c29?style=for-the-badge&logo=anthropic&logoColor=bb9af7" alt="Automação com IA" />
+<img src="https://img.shields.io/badge/BDD%20%26%20APIs-0f0c29?style=for-the-badge&logo=cucumber&logoColor=9ece6a" alt="BDD e APIs" />
 
 <a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="34" alt="LinkedIn" title="LinkedIn" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -13,6 +15,8 @@
 <a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="34" alt="Gmail" title="Gmail" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="34" alt="GitHub" title="GitHub" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=jefsantana&style=flat-square&color=7aa2f7&label=visitas+no+perfil" alt="Visitas no perfil" />
 
 </div>
 
