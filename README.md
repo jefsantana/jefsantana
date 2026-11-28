@@ -40,11 +40,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 </table>
 
 ```yaml
-nome: Jeferson Santana
-cargo: Analista de Testes QA
-empresa: NTT DATA Europe & Latam
-projeto: Vivo — app Vivo+ e sistemas integrados
-foco: automação de testes com IA, BDD/Gherkin, APIs e Mobile
+
 ```
 
 <br/>
