@@ -1,64 +1,171 @@
-### Olá 😎
-
-Sou Jeferson Santana, QA Engineer apaixonado por tecnologia, focado em transformar ideias em soluções através do código.
-
-Hoje atuo com **automação de testes (BDD/Gherkin)**, **testes de API e Mobile com IA** e garantia de qualidade em ambiente ágil, em projeto para a Vivo (aplicativo Vivo+ e sistemas integrados) pela NTT DATA Europe & Latam.
-
-Este é o espaço onde compartilho meus projetos, onde a imaginação e a criatividade se tornam código.
-
-- 💬 Pergunte-me sobre qualquer coisa [aqui](https://www.linkedin.com/in/jeferson-santana-machado/)
-- 📫 Como entrar em contato comigo: [@_JefSantana](https://www.instagram.com/jefsantanaofc/)
-
-<br />
-
 <div align="center">
 
-<a href="https://www.instagram.com/jefsantanaofc/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="mailto:jefersonsm.js@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/jeferson-santana-machado/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jeferson%20Santana&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=QA%20Engineer%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20Qualidade%20de%20Software&descSize=16&descAlignY=55" width="100%" />
+
+<a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="52" alt="LinkedIn" title="LinkedIn" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/jefsantanaofc/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="52" alt="Instagram" title="Instagram" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="52" alt="Gmail" title="Gmail" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="52" alt="GitHub" title="GitHub" /></a>
 
 </div>
 
-<h3 align="center">🎯 O que faço no dia a dia</h3>
+<br/>
 
-- 🤖 Automação de testes de API e do app mobile com IA, usando agentes e skills no VS Code, incluindo execução em Device Farm
-- 📝 Escrita de cenários em BDD (Gherkin) e implementação dos steps de automação
-- 🔌 Testes de APIs REST com Postman e validação de dados com Oracle SQL
-- 🔗 Validação de integrações com CRM, Salesforce, SAP ECC e SAP COMM
-- 🧪 Testes manuais (funcionais, regressivos e exploratórios) em aplicações Web e Mobile
-- 📋 Gestão de casos de teste, execuções e defeitos no Octane e no Jira
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
-<h3 align="center">🛠️ Tecnologias</h3>
+<h3><img src="assets/ic-sobre.svg" height="26" align="absmiddle" alt="" />&nbsp; Sobre mim</h3>
+
+<table>
+<tr>
+<td width="180" valign="middle" align="center">
+<img src="assets/robo-digitando.svg" width="160" alt="Robô digitando" />
+</td>
+<td valign="middle">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=QA+Engineer+na+NTT+DATA+%7C+projeto+Vivo;Automa%C3%A7%C3%A3o+de+testes+com+IA%2C+BDD+e+APIs;Transformando+ideias+em+c%C3%B3digo+%E2%9A%A1" alt="Sobre mim" />
+
+Transformo ideias em soluções através do código. Atuo com <b>automação de testes</b>, <b>testes de API e Mobile com IA</b> e <b>garantia de qualidade em ambiente ágil</b>. Este é o espaço onde a imaginação e a criatividade se tornam código.
+
+</td>
+</tr>
+</table>
+
+```yaml
+nome:      Jeferson Santana
+cargo:     QA Engineer
+empresa:   NTT DATA Europe & Latam
+projeto:   Vivo — app Vivo+ e sistemas integrados
+foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
+```
+
+<br/>
+
+<h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 Automação com IA**<br/>
+Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
+
+**📝 BDD / Gherkin**<br/>
+Escrita de cenários e implementação dos steps de automação.
+
+**🔌 APIs & Dados**<br/>
+Testes de APIs REST com Postman e validação de dados com Oracle SQL.
+
+</td>
+<td width="50%" valign="top">
+
+**🔗 Integrações**<br/>
+Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.
+
+**🧪 Testes manuais**<br/>
+Funcionais, regressivos e exploratórios em Web e Mobile.
+
+**📋 Gestão de qualidade**<br/>
+Casos de teste, execuções e defeitos no Octane e no Jira.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white)
-![Github](https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+<h3><img src="assets/ic-tech.svg" height="26" align="absmiddle" alt="" />&nbsp; Tecnologias e ferramentas</h3>
+
+<b>🤖 Automação &amp; Testes</b>
+
+<a href="https://www.cypress.io" target="_blank" title="Cypress"><img src="https://skillicons.dev/icons?i=cypress&theme=dark" height="44" alt="Cypress" title="Cypress" /></a>
+&nbsp;&nbsp;
+<a href="https://www.selenium.dev" target="_blank" title="Selenium"><img src="https://skillicons.dev/icons?i=selenium&theme=dark" height="44" alt="Selenium" title="Selenium" /></a>
+&nbsp;&nbsp;
+<a href="https://appium.io" target="_blank" title="Appium"><img src="assets/ic-appium.svg" height="44" alt="Appium" title="Appium" /></a>
+&nbsp;&nbsp;
+<a href="https://cucumber.io" target="_blank" title="Cucumber (BDD / Gherkin)"><img src="assets/ic-cucumber.svg" height="44" alt="Cucumber (BDD / Gherkin)" title="Cucumber (BDD / Gherkin)" /></a>
+&nbsp;&nbsp;
+<a href="https://www.postman.com" target="_blank" title="Postman"><img src="https://skillicons.dev/icons?i=postman&theme=dark" height="44" alt="Postman" title="Postman" /></a>
+&nbsp;&nbsp;
+<a href="https://claude.ai" target="_blank" title="Claude"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude" height="44" alt="Claude" title="Claude" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot"><img src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot" height="44" alt="GitHub Copilot" title="GitHub Copilot" /></a>
+&nbsp;&nbsp;
+<a href="https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview" target="_blank" title="Skills"><img src="assets/ic-skills.svg" height="44" alt="Skills" title="Skills" /></a>
+&nbsp;&nbsp;
+<a href="https://docs.claude.com/en/docs/claude-code/sub-agents" target="_blank" title="Agentes de IA"><img src="assets/ic-agentes.svg" height="44" alt="Agentes de IA" title="Agentes de IA" /></a>
+&nbsp;&nbsp;
+<a href="https://modelcontextprotocol.io" target="_blank" title="MCP (Model Context Protocol)"><img src="assets/ic-mcp.svg" height="44" alt="MCP (Model Context Protocol)" title="MCP (Model Context Protocol)" /></a>
+
+<sub>Cypress&nbsp;&nbsp;·&nbsp;&nbsp;Selenium&nbsp;&nbsp;·&nbsp;&nbsp;Appium&nbsp;&nbsp;·&nbsp;&nbsp;Cucumber (BDD / Gherkin)&nbsp;&nbsp;·&nbsp;&nbsp;Postman&nbsp;&nbsp;·&nbsp;&nbsp;Claude&nbsp;&nbsp;·&nbsp;&nbsp;GitHub Copilot&nbsp;&nbsp;·&nbsp;&nbsp;Skills&nbsp;&nbsp;·&nbsp;&nbsp;Agentes de IA&nbsp;&nbsp;·&nbsp;&nbsp;MCP</sub>
+
+<br/>
+
+<b>🔗 Dados &amp; Integrações</b>
+
+<a href="https://www.oracle.com/database" target="_blank" title="Oracle SQL"><img src="https://go-skill-icons.vercel.app/api/icons?i=oracle" height="44" alt="Oracle SQL" title="Oracle SQL" /></a>
+&nbsp;&nbsp;
+<a href="https://www.sap.com" target="_blank" title="SAP"><img src="assets/ic-sap.svg" height="44" alt="SAP" title="SAP" /></a>
+&nbsp;&nbsp;
+<a href="https://www.salesforce.com" target="_blank" title="Salesforce"><img src="https://go-skill-icons.vercel.app/api/icons?i=salesforce" height="44" alt="Salesforce" title="Salesforce" /></a>
+
+<sub>Oracle SQL&nbsp;&nbsp;·&nbsp;&nbsp;SAP (ECC / COMM)&nbsp;&nbsp;·&nbsp;&nbsp;Salesforce</sub>
+
+<br/>
+
+<b>📋 Gestão &amp; Processos</b>
+
+<a href="https://www.atlassian.com/software/jira" target="_blank" title="Jira"><img src="https://go-skill-icons.vercel.app/api/icons?i=jira" height="44" alt="Jira" title="Jira" /></a>
+&nbsp;&nbsp;
+<a href="https://www.atlassian.com/software/confluence" target="_blank" title="Confluence"><img src="https://go-skill-icons.vercel.app/api/icons?i=confluence" height="44" alt="Confluence" title="Confluence" /></a>
+&nbsp;&nbsp;
+<a href="https://www.opentext.com" target="_blank" title="Octane (OpenText)"><img src="assets/ic-octane.svg" height="44" alt="Octane (OpenText)" title="Octane (OpenText)" /></a>
+&nbsp;&nbsp;
+<a href="https://scrumguides.org" target="_blank" title="Scrum"><img src="assets/ic-scrum.svg" height="44" alt="Scrum" title="Scrum" /></a>
+&nbsp;&nbsp;
+<a href="https://www.atlassian.com/agile/kanban" target="_blank" title="Kanban"><img src="assets/ic-kanban.svg" height="44" alt="Kanban" title="Kanban" /></a>
+
+<sub>Jira&nbsp;&nbsp;·&nbsp;&nbsp;Confluence&nbsp;&nbsp;·&nbsp;&nbsp;Octane (OpenText)&nbsp;&nbsp;·&nbsp;&nbsp;Scrum&nbsp;&nbsp;·&nbsp;&nbsp;Kanban</sub>
+
+<br/>
+
+<b>💻 Desenvolvimento</b>
+
+<a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" height="44" alt="JavaScript" title="JavaScript" /></a>
+&nbsp;&nbsp;
+<a href="https://nodejs.org" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="44" alt="Node.js" title="Node.js" /></a>
+&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" height="44" alt="HTML5" title="HTML5" /></a>
+&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" height="44" alt="CSS3" title="CSS3" /></a>
+&nbsp;&nbsp;
+<a href="https://git-scm.com" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" height="44" alt="Git" title="Git" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" title="GitHub" /></a>
+&nbsp;&nbsp;
+<a href="https://code.visualstudio.com" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="44" alt="VS Code" title="VS Code" /></a>
+
+<sub>JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Node.js&nbsp;&nbsp;·&nbsp;&nbsp;HTML5&nbsp;&nbsp;·&nbsp;&nbsp;CSS3&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;GitHub&nbsp;&nbsp;·&nbsp;&nbsp;VS Code</sub>
 
 </div>
 
-<h3 align="center">⚙️ Processos e ferramentas</h3>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
 <div align="center">
 
-![Gherkin](https://img.shields.io/badge/BDD%20%2F%20Gherkin-00A818?style=for-the-badge&logo=cucumber&logoColor=white)
-![IA](https://img.shields.io/badge/IA%20aplicada%20a%20QA-6E40C9?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Device Farm](https://img.shields.io/badge/Device%20Farm-1F6FEB?style=for-the-badge)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![Octane](https://img.shields.io/badge/Octane-01A982?style=for-the-badge)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrum&logoColor=white)
-![Kanban](https://img.shields.io/badge/Kanban-0077B5?style=for-the-badge&logo=kanban&logoColor=white)
+<h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; GitHub em números</h3>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Estatísticas do GitHub de Jeferson" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jefsantana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&text_color=c0caf5&langs_count=8" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -66,20 +173,14 @@ Este é o espaço onde compartilho meus projetos, onde a imaginação e a criati
 
 <div align="center">
 
-[![Jeferson's github stats](https://github-stats-extended.vercel.app/api?username=jefsantana&show_icons=true&theme=buefy)](https://github.com/jefsantana)
+<h3><img src="assets/ic-chat.svg" height="26" align="absmiddle" alt="" />&nbsp; Vamos conversar?</h3>
 
-<br />
+Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">LinkedIn</a> ou no <a href="https://www.instagram.com/jefsantanaofc/">Instagram</a> — pergunte-me sobre qualquer coisa.
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=jefsantana&layout=compact&show_icons=true&theme=buefy)](https://github.com/jefsantana)
+<br/>
 
-</div>
+<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses 4:13</b>
 
-__________________________________________________________________________________________________________________
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=130&width=200%&section=footer"/>
-
-Tudo posso Naquele que me fortalece. Filipenses 4:13
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
 
 </div>
