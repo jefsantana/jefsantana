@@ -1,18 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=Jeferson%20Santana&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=Analista%20de%20Testes%20QA%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20BDD%20e%20APIs&descSize=14&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=130&section=header" width="100%" alt="" />
 
-<a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="40" alt="LinkedIn" title="LinkedIn" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/jefsantanaofc/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="40" alt="Instagram" title="Instagram" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="40" alt="Gmail" title="Gmail" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" title="GitHub" /></a>
+<h1>Jeferson Santana</h1>
+
+<p><b>Analista de Testes QA</b> &nbsp;·&nbsp; Automação com IA &nbsp;·&nbsp; BDD e APIs</p>
+
+<a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="34" alt="LinkedIn" title="LinkedIn" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/jefsantanaofc/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="34" alt="Instagram" title="Instagram" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="34" alt="Gmail" title="Gmail" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="34" alt="GitHub" title="GitHub" /></a>
 
 </div>
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
@@ -27,42 +29,32 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA+%7C+projeto+Vivo;Automa%C3%A7%C3%A3o+de+testes+com+IA%2C+BDD+e+APIs;Transformando+ideias+em+c%C3%B3digo+%E2%9A%A1" alt="Sobre mim" />
 
-Transformo ideias em soluções através do código. Atuo com <b>automação de testes</b>, <b>testes de API e Mobile com IA</b> e <b>garantia de qualidade em ambiente ágil</b>. Antes da tecnologia, foram mais de 10 anos liderando equipes em gestão de riscos e processos — bagagem que hoje me ajuda a enxergar qualidade além do código.
+Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>garantia de qualidade em ambiente ágil</b>. Trabalho junto ao time nos processos de entrega de melhorias, correções e abertura de bugs — sempre buscando enxergar qualidade além do código.
 
 </td>
 </tr>
 </table>
 
 ```yaml
-nome:      Jeferson Santana
-cargo:     Analista de Testes QA
-empresa:   NTT DATA Europe & Latam
-projeto:   Vivo — app Vivo+ e sistemas integrados
-foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
+nome: Jeferson Santana
+cargo: Analista de Testes QA
+empresa: NTT DATA Europe & Latam
+projeto: Vivo — app Vivo+ e sistemas integrados
+foco: automação de testes com IA, BDD/Gherkin, APIs e Mobile
 ```
 
 <br/>
 
 <h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
-<table width="100%">
-<tr>
-<td width="100%" valign="top">
-
-<sub><b>🤖 Automação com IA</b><br/>Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.</sub><br/><br/>
-<sub><b>📝 BDD / Gherkin</b><br/>Escrita de cenários e implementação dos steps de automação.</sub><br/><br/>
-<sub><b>🔌 APIs &amp; Dados</b><br/>Testes de APIs REST com Postman e validação de dados com Oracle SQL.</sub><br/><br/>
-<sub><b>🗂️ Cenários e massas de dados</b><br/>Criação de cenários, casos de teste e massas de dados para fluxos críticos.</sub><br/><br/>
-<sub><b>🔗 Integrações</b><br/>Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.</sub><br/><br/>
-<sub><b>🧪 Testes manuais</b><br/>Funcionais, regressivos e exploratórios em Web e Mobile.</sub><br/><br/>
-<sub><b>📋 Gestão de qualidade</b><br/>Casos de teste, execuções e defeitos no Octane e no Jira.</sub><br/><br/>
-<sub><b>🔍 Análise de requisitos</b><br/>Apoio na análise de requisitos, antecipando riscos e inconsistências.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=1" width="870" alt="" />
-
-</td>
-</tr>
-</table>
+- **🤖 Automação com IA** — Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
+- **📝 BDD / Gherkin** — Escrita de cenários e implementação dos steps de automação.
+- **🔌 APIs & Dados** — Testes de APIs REST com Postman e validação de dados com Oracle SQL.
+- **🗂️ Cenários e massas de dados** — Criação de cenários, casos de teste e massas de dados para fluxos críticos.
+- **🔗 Integrações** — Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.
+- **🧪 Testes manuais** — Funcionais, regressivos e exploratórios em Web e Mobile.
+- **📋 Gestão de qualidade** — Casos de teste, execuções e defeitos no Octane e no Jira.
+- **🔍 Análise de requisitos** — Apoio na análise de requisitos, antecipando riscos e inconsistências.
 
 <br/>
 
@@ -185,6 +177,6 @@ Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">Link
 
 <i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses 4:13</b>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
 
 </div>
