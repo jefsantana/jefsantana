@@ -2,13 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=150&section=header&text=Jeferson%20Santana&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=Analista%20de%20Testes%20QA%20%7C%20Automa%C3%A7%C3%A3o%20com%20IA%20%7C%20BDD%20e%20APIs&descSize=14&descAlignY=58" width="100%" />
 
-<a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="52" alt="LinkedIn" title="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/jeferson-santana-machado/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="40" alt="LinkedIn" title="LinkedIn" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/jefsantanaofc/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="52" alt="Instagram" title="Instagram" /></a>
+<a href="https://www.instagram.com/jefsantanaofc/" title="Instagram"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="40" alt="Instagram" title="Instagram" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="52" alt="Gmail" title="Gmail" /></a>
+<a href="mailto:jefersonsm.js@gmail.com" title="Gmail"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="40" alt="Gmail" title="Gmail" /></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="52" alt="GitHub" title="GitHub" /></a>
+<a href="https://github.com/jefsantana" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="40" alt="GitHub" title="GitHub" /></a>
 
 </div>
 
@@ -45,33 +45,18 @@ foco:      automação de testes com IA, BDD/Gherkin, APIs e Mobile
 
 <h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
-<table>
+<table width="100%">
 <tr>
-<td valign="top">
+<td width="100%" valign="top">
 
-**🤖 Automação com IA**<br/>
-Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
-
-**📝 BDD / Gherkin**<br/>
-Escrita de cenários e implementação dos steps de automação.
-
-**🔌 APIs & Dados**<br/>
-Testes de APIs REST com Postman e validação de dados com Oracle SQL.
-
-**🗂️ Cenários e massas de dados**<br/>
-Criação de cenários, casos de teste e massas de dados para fluxos críticos.
-
-**🔗 Integrações**<br/>
-Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.
-
-**🧪 Testes manuais**<br/>
-Funcionais, regressivos e exploratórios em Web e Mobile.
-
-**📋 Gestão de qualidade**<br/>
-Casos de teste, execuções e defeitos no Octane e no Jira.
-
-**🔍 Análise de requisitos**<br/>
-Apoio na análise de requisitos, antecipando riscos e inconsistências.
+<sub><b>🤖 Automação com IA</b><br/>Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.</sub><br/><br/>
+<sub><b>📝 BDD / Gherkin</b><br/>Escrita de cenários e implementação dos steps de automação.</sub><br/><br/>
+<sub><b>🔌 APIs &amp; Dados</b><br/>Testes de APIs REST com Postman e validação de dados com Oracle SQL.</sub><br/><br/>
+<sub><b>🗂️ Cenários e massas de dados</b><br/>Criação de cenários, casos de teste e massas de dados para fluxos críticos.</sub><br/><br/>
+<sub><b>🔗 Integrações</b><br/>Validação de fluxos com CRM, Salesforce, SAP ECC e SAP COMM.</sub><br/><br/>
+<sub><b>🧪 Testes manuais</b><br/>Funcionais, regressivos e exploratórios em Web e Mobile.</sub><br/><br/>
+<sub><b>📋 Gestão de qualidade</b><br/>Casos de teste, execuções e defeitos no Octane e no Jira.</sub><br/><br/>
+<sub><b>🔍 Análise de requisitos</b><br/>Apoio na análise de requisitos, antecipando riscos e inconsistências.</sub><br/><br/>
 
 </td>
 </tr>
