@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <g transform="translate(16 16)">
+    <g fill="#7aa2f7">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+      <path d="M-2.2-13h4.4l.7 3.4 3 1.3 2.9-2 3.1 3.1-2 2.9 1.3 3 3.4.7v4.4l-3.4.7-1.3 3 2 2.9-3.1 3.1-2.9-2-3 1.3-.7 3.4h-4.4l-.7-3.4-3-1.3-2.9 2-3.1-3.1 2-2.9-1.3-3-3.4-.7v-4.4l3.4-.7 1.3-3-2-2.9 3.1-3.1 2.9 2 3-1.3z"/>
+    </g>
+    <circle r="4.6" fill="#0f0c29"/>
+    <circle r="2.4" fill="#bb9af7"/>
+  </g>
+</svg>
