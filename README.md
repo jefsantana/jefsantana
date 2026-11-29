@@ -17,7 +17,7 @@
 
 </div>
 
-<h3><img src="assets/ic-sobre.svg" height="26" align="absmiddle" alt="" />&nbsp; Sobre mim</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; Sobre mim</h3>
 
 <table>
 <tr>
@@ -36,7 +36,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<h3><img src="assets/ic-dia.svg" height="26" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
 - <img src="assets/ic-dd-ia.svg" height="18" align="absmiddle" alt="" /> **Automação com IA** — Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
 - <img src="assets/ic-dd-bdd.svg" height="18" align="absmiddle" alt="" /> **BDD / Gherkin** — Escrita de cenários e implementação dos steps de automação.
@@ -137,7 +137,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
-<h3><img src="assets/ic-formacao.svg" height="26" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" height="38" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
 
 - <img src="assets/ic-fm-graduacao.svg" height="18" align="absmiddle" alt="" /> **Tecnologia em Análise e Desenvolvimento de Sistemas** — FASUL Educacional *(2024 – 2027)*
 - <img src="assets/ic-fm-fullstack.svg" height="18" align="absmiddle" alt="" /> **Desenvolvimento Full Stack** — Dev Club *(2025 – 2026)*: HTML, CSS, JavaScript, React, Node.js, API REST, banco de dados e Git
