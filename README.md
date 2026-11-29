@@ -22,11 +22,11 @@
 <table>
 <tr>
 <td width="180" valign="middle" align="center">
-<img src="assets/robo-digitando.svg" width="160" alt="Robô digitando" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="160" alt="Pessoa programando" />
 </td>
 <td valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA+%7C+projeto+Vivo;Automa%C3%A7%C3%A3o+de+testes+com+IA%2C+BDD+e+APIs;Transformando+ideias+em+c%C3%B3digo+%E2%9A%A1" alt="Sobre mim" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA;Automa%C3%A7%C3%A3o+de+testes+com+agentes+e+skills+de+IA;Cen%C3%A1rios+em+Gherkin%2C+steps+automatizados;Qualidade+antes+do+bug+chegar+em+produ%C3%A7%C3%A3o" alt="Sobre mim" />
 
 Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>garantia de qualidade em ambiente ágil</b>. Trabalho junto ao time nos processos de entrega de melhorias, correções e abertura de bugs — sempre buscando enxergar qualidade além do código.
 
@@ -36,7 +36,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" height="38" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
 - <img src="assets/ic-dd-ia.svg" height="18" align="absmiddle" alt="" /> **Automação com IA** — Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
 - <img src="assets/ic-dd-bdd.svg" height="18" align="absmiddle" alt="" /> **BDD / Gherkin** — Escrita de cenários e implementação dos steps de automação.
@@ -53,7 +53,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <div align="center">
 
-<h3><img src="assets/ic-tech.svg" height="26" align="absmiddle" alt="" />&nbsp; Tecnologias e ferramentas</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Mechanic%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; Tecnologias e ferramentas</h3>
 
 <b><img src="assets/ic-gr-automacao.svg" height="20" align="absmiddle" alt="" />&nbsp; Automação &amp; Testes</b>
 
@@ -137,7 +137,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3" width="100%" alt="" />
 
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" height="38" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Student%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; Formação e certificações</h3>
 
 - <img src="assets/ic-fm-graduacao.svg" height="18" align="absmiddle" alt="" /> **Tecnologia em Análise e Desenvolvimento de Sistemas** — FASUL Educacional *(2024 – 2027)*
 - <img src="assets/ic-fm-fullstack.svg" height="18" align="absmiddle" alt="" /> **Desenvolvimento Full Stack** — Dev Club *(2025 – 2026)*: HTML, CSS, JavaScript, React, Node.js, API REST, banco de dados e Git
