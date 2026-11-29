@@ -36,7 +36,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <br/>
 
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" height="38" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Writing%20Hand%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; O que faço no dia a dia</h3>
 
 - <img src="assets/ic-dd-ia.svg" height="18" align="absmiddle" alt="" /> **Automação com IA** — Testes de API e do app mobile usando agentes e skills no VS Code, com execução em Device Farm.
 - <img src="assets/ic-dd-bdd.svg" height="18" align="absmiddle" alt="" /> **BDD / Gherkin** — Escrita de cenários e implementação dos steps de automação.
