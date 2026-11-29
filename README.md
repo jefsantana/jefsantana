@@ -106,8 +106,10 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 <a href="https://scrumguides.org" target="_blank" title="Scrum"><img src="assets/ic-scrum.svg" height="44" alt="Scrum" title="Scrum" /></a>
 &nbsp;&nbsp;
 <a href="https://www.atlassian.com/agile/kanban" target="_blank" title="Kanban"><img src="assets/ic-kanban.svg" height="44" alt="Kanban" title="Kanban" /></a>
+&nbsp;&nbsp;
+<a href="https://gohorseprocess.wordpress.com/" target="_blank" title="Go Horse"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f40e.png" height="44" alt="Go Horse" title="Go Horse" /></a>
 
-<sub>Jira&nbsp;&nbsp;·&nbsp;&nbsp;Confluence&nbsp;&nbsp;·&nbsp;&nbsp;Octane (OpenText)&nbsp;&nbsp;·&nbsp;&nbsp;Scrum&nbsp;&nbsp;·&nbsp;&nbsp;Kanban</sub>
+<sub>Jira&nbsp;&nbsp;·&nbsp;&nbsp;Confluence&nbsp;&nbsp;·&nbsp;&nbsp;Octane (OpenText)&nbsp;&nbsp;·&nbsp;&nbsp;Scrum&nbsp;&nbsp;·&nbsp;&nbsp;Kanban&nbsp;&nbsp;·&nbsp;&nbsp;Go Horse</sub>
 
 <br/>
 
