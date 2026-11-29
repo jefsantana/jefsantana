@@ -26,7 +26,7 @@
 </td>
 <td valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA;Automa%C3%A7%C3%A3o+de+testes+com+agentes+e+skills+de+IA;Cen%C3%A1rios+em+Gherkin%2C+steps+automatizados;Qualidade+antes+do+bug+chegar+em+produ%C3%A7%C3%A3o" alt="Sobre mim" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA;Automa%C3%A7%C3%A3o+de+testes+com+agentes+e+skills;Cen%C3%A1rios+em+Gherkin%2C+steps+automatizados;Qualidade+antes+do+bug+chegar+em+produ%C3%A7%C3%A3o" alt="Sobre mim" />
 
 Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>garantia de qualidade em ambiente ágil</b>. Trabalho junto ao time nos processos de entrega de melhorias, correções e abertura de bugs — sempre buscando enxergar qualidade além do código.
 
