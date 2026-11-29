@@ -128,8 +128,10 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 <a href="https://github.com" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" title="GitHub" /></a>
 &nbsp;&nbsp;
 <a href="https://code.visualstudio.com" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="44" alt="VS Code" title="VS Code" /></a>
+&nbsp;&nbsp;
+<a href="https://www.jetbrains.com/idea/" target="_blank" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea&theme=dark" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA" /></a>
 
-<sub>JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Node.js&nbsp;&nbsp;·&nbsp;&nbsp;HTML5&nbsp;&nbsp;·&nbsp;&nbsp;CSS3&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;GitHub&nbsp;&nbsp;·&nbsp;&nbsp;VS Code</sub>
+<sub>JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Node.js&nbsp;&nbsp;·&nbsp;&nbsp;HTML5&nbsp;&nbsp;·&nbsp;&nbsp;CSS3&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;GitHub&nbsp;&nbsp;·&nbsp;&nbsp;VS Code&nbsp;&nbsp;·&nbsp;&nbsp;IntelliJ IDEA</sub>
 
 </div>
 
