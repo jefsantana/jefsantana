@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:7aa2f7,100:24243e&height=100&section=header" width="100%" alt="" style="display:block;margin-bottom:-20px" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:7aa2f7,100:24243e&height=100&section=header" width="100%" alt="" style="display:block;margin-bottom:-40px" />
 <h1 style="margin-top:0;margin-bottom:12px">Jeferson Santana Machado</h1>
 
 <a href="https://www.linkedin.com/in/jeferson-santana-machado/"><img src="https://img.shields.io/badge/Analista%20de%20Testes%20QA-0f0c29?style=for-the-badge&logo=testinglibrary&logoColor=7aa2f7" alt="Analista de Testes QA" /></a>
