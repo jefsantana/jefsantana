@@ -25,7 +25,13 @@ jobs:
           card: stats
           options: "username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5"
           path: assets/github-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # O card de estatísticas consulta dados (stars, PRs, issues) em todos os
+          # repositórios públicos do usuário, algo que o GITHUB_TOKEN padrão não tem
+          # permissão para ler. É necessário um Personal Access Token com escopos
+          # "repo" e "read:user", salvo como o secret STATS_TOKEN deste repositório.
+          # Enquanto o secret não existir, usa o GITHUB_TOKEN como alternativa (o
+          # card pode aparecer com um aviso de permissão até o secret ser criado).
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Gerar card de linguagens mais usadas
         uses: soulteary/github-readme-stats-action@v1.0.0
