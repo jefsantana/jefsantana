@@ -1,0 +1,44 @@
+name: Atualizar cards de estatísticas do GitHub
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia às 06:00 UTC (03:00 em São Paulo)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/github-stats.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar card de estatísticas
+        uses: soulteary/github-readme-stats-action@v1.0.0
+        with:
+          card: stats
+          options: "username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5"
+          path: assets/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Gerar card de linguagens mais usadas
+        uses: soulteary/github-readme-stats-action@v1.0.0
+        with:
+          card: top-langs
+          options: "username=jefsantana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&text_color=c0caf5&langs_count=8"
+          path: assets/github-top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commitar cards atualizados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/github-top-langs.svg
+          git diff --staged --quiet || git commit -m "chore: atualizar cards de estatísticas do GitHub"
+          git push

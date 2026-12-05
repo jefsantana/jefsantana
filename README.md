@@ -155,8 +155,8 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; GitHub em números</h3>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Estatísticas do GitHub de Jeferson" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jefsantana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&text_color=c0caf5&langs_count=8" alt="Linguagens mais usadas" />
+<img height="165" src="assets/github-stats.svg" alt="Estatísticas do GitHub de Jeferson" />
+<img height="165" src="assets/github-top-langs.svg" alt="Linguagens mais usadas" />
 
 </div>
 
