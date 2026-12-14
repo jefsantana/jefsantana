@@ -69,9 +69,9 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://github.com/features/actions" target="_blank" title="GitHub Actions (CI)"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="44" alt="GitHub Actions (CI)" title="GitHub Actions (CI)" /></a>
 &nbsp;&nbsp;
-<a href="https://claude.ai" target="_blank" title="Claude"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude" height="44" alt="Claude" title="Claude" /></a>
+<a href="https://claude.ai" target="_blank" title="Claude"><img src="assets/ic-claude.svg" height="44" alt="Claude" title="Claude" /></a>
 &nbsp;&nbsp;
-<a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot"><img src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot" height="44" alt="GitHub Copilot" title="GitHub Copilot" /></a>
+<a href="https://github.com/features/copilot" target="_blank" title="GitHub Copilot"><img src="assets/ic-copilot.svg" height="44" alt="GitHub Copilot" title="GitHub Copilot" /></a>
 &nbsp;&nbsp;
 <a href="https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview" target="_blank" title="Skills"><img src="assets/ic-skills.svg" height="44" alt="Skills" title="Skills" /></a>
 &nbsp;&nbsp;
@@ -85,11 +85,11 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <b><img src="assets/ic-gr-dados.svg" height="20" align="absmiddle" alt="" />&nbsp; Dados &amp; Integrações</b>
 
-<a href="https://www.oracle.com/database" target="_blank" title="Oracle SQL"><img src="https://go-skill-icons.vercel.app/api/icons?i=oracle" height="44" alt="Oracle SQL" title="Oracle SQL" /></a>
+<a href="https://www.oracle.com/database" target="_blank" title="Oracle SQL"><img src="assets/ic-oracle.svg" height="44" alt="Oracle SQL" title="Oracle SQL" /></a>
 &nbsp;&nbsp;
 <a href="https://www.sap.com" target="_blank" title="SAP"><img src="assets/ic-sap.svg" height="44" alt="SAP" title="SAP" /></a>
 &nbsp;&nbsp;
-<a href="https://www.salesforce.com" target="_blank" title="Salesforce"><img src="https://go-skill-icons.vercel.app/api/icons?i=salesforce" height="44" alt="Salesforce" title="Salesforce" /></a>
+<a href="https://www.salesforce.com" target="_blank" title="Salesforce"><img src="assets/ic-salesforce.svg" height="44" alt="Salesforce" title="Salesforce" /></a>
 
 <sub>Oracle SQL&nbsp;&nbsp;·&nbsp;&nbsp;SAP (ECC / COMM)&nbsp;&nbsp;·&nbsp;&nbsp;Salesforce</sub>
 
@@ -97,9 +97,9 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <b><img src="assets/ic-gr-gestao.svg" height="20" align="absmiddle" alt="" />&nbsp; Gestão &amp; Processos</b>
 
-<a href="https://www.atlassian.com/software/jira" target="_blank" title="Jira"><img src="https://go-skill-icons.vercel.app/api/icons?i=jira" height="44" alt="Jira" title="Jira" /></a>
+<a href="https://www.atlassian.com/software/jira" target="_blank" title="Jira"><img src="assets/ic-jira.svg" height="44" alt="Jira" title="Jira" /></a>
 &nbsp;&nbsp;
-<a href="https://www.atlassian.com/software/confluence" target="_blank" title="Confluence"><img src="https://go-skill-icons.vercel.app/api/icons?i=confluence" height="44" alt="Confluence" title="Confluence" /></a>
+<a href="https://www.atlassian.com/software/confluence" target="_blank" title="Confluence"><img src="assets/ic-confluence.svg" height="44" alt="Confluence" title="Confluence" /></a>
 &nbsp;&nbsp;
 <a href="https://www.opentext.com" target="_blank" title="Octane (OpenText)"><img src="assets/ic-octane.svg" height="44" alt="Octane (OpenText)" title="Octane (OpenText)" /></a>
 &nbsp;&nbsp;
