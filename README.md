@@ -19,20 +19,13 @@
 
 <h3><img src="assets/externas/emoji-hand-with-fingers-splayed.png" height="38" align="absmiddle" alt="" />&nbsp; Sobre mim</h3>
 
-<table>
-<tr>
-<td width="180" valign="middle" align="center">
-<img src="assets/externas/emoji-man-technologist.png" width="160" alt="Pessoa programando" />
-</td>
-<td valign="middle">
-
-<img src="assets/externas/texto-digitando.svg" alt="Sobre mim" />
+<div align="center">
+<img src="assets/externas/emoji-man-technologist.png" width="140" alt="Pessoa programando" />
+<br/>
+<img src="assets/externas/texto-digitando.svg" alt="Analista de Testes QA" />
+</div>
 
 Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>garantia de qualidade em ambiente ágil</b>. Trabalho junto ao time nos processos de entrega de melhorias, correções e abertura de bugs — sempre buscando enxergar qualidade além do código.
-
-</td>
-</tr>
-</table>
 
 <br/>
 
@@ -79,7 +72,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://modelcontextprotocol.io" target="_blank" title="MCP (Model Context Protocol)"><img src="assets/ic-mcp.svg" height="44" alt="MCP (Model Context Protocol)" title="MCP (Model Context Protocol)" /></a>
 
-<sub>Cypress&nbsp;&nbsp;·&nbsp;&nbsp;Selenium&nbsp;&nbsp;·&nbsp;&nbsp;Appium&nbsp;&nbsp;·&nbsp;&nbsp;Cucumber (BDD / Gherkin)&nbsp;&nbsp;·&nbsp;&nbsp;Postman&nbsp;&nbsp;·&nbsp;&nbsp;GitHub Actions&nbsp;&nbsp;·&nbsp;&nbsp;Claude&nbsp;&nbsp;·&nbsp;&nbsp;GitHub Copilot&nbsp;&nbsp;·&nbsp;&nbsp;Skills&nbsp;&nbsp;·&nbsp;&nbsp;Agentes de IA&nbsp;&nbsp;·&nbsp;&nbsp;MCP</sub>
+<sub>Cypress&nbsp;· Selenium&nbsp;· Appium&nbsp;· Cucumber&nbsp;(BDD&nbsp;/&nbsp;Gherkin)&nbsp;· Postman&nbsp;· GitHub&nbsp;Actions&nbsp;· Claude&nbsp;· GitHub&nbsp;Copilot&nbsp;· Skills&nbsp;· Agentes&nbsp;de&nbsp;IA&nbsp;· MCP</sub>
 
 <br/>
 
@@ -91,7 +84,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://www.salesforce.com" target="_blank" title="Salesforce"><img src="assets/ic-salesforce.svg" height="44" alt="Salesforce" title="Salesforce" /></a>
 
-<sub>Oracle SQL&nbsp;&nbsp;·&nbsp;&nbsp;SAP (ECC / COMM)&nbsp;&nbsp;·&nbsp;&nbsp;Salesforce</sub>
+<sub>Oracle&nbsp;SQL&nbsp;· SAP&nbsp;(ECC&nbsp;/&nbsp;COMM)&nbsp;· Salesforce</sub>
 
 <br/>
 
@@ -109,7 +102,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://gohorseprocess.wordpress.com/" target="_blank" title="Go Horse"><img src="assets/externas/emoji-cavalo.png" height="44" alt="Go Horse" title="Go Horse" /></a>
 
-<sub>Jira&nbsp;&nbsp;·&nbsp;&nbsp;Confluence&nbsp;&nbsp;·&nbsp;&nbsp;Octane (OpenText)&nbsp;&nbsp;·&nbsp;&nbsp;Scrum&nbsp;&nbsp;·&nbsp;&nbsp;Kanban&nbsp;&nbsp;·&nbsp;&nbsp;Go Horse</sub>
+<sub>Jira&nbsp;· Confluence&nbsp;· Octane&nbsp;(OpenText)&nbsp;· Scrum&nbsp;· Kanban&nbsp;· Go&nbsp;Horse</sub>
 
 <br/>
 
@@ -131,7 +124,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://www.jetbrains.com/idea/" target="_blank" title="IntelliJ IDEA"><img src="assets/externas/icone-idea.svg" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA" /></a>
 
-<sub>JavaScript&nbsp;&nbsp;·&nbsp;&nbsp;Node.js&nbsp;&nbsp;·&nbsp;&nbsp;HTML5&nbsp;&nbsp;·&nbsp;&nbsp;CSS3&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;GitHub&nbsp;&nbsp;·&nbsp;&nbsp;VS Code&nbsp;&nbsp;·&nbsp;&nbsp;IntelliJ IDEA</sub>
+<sub>JavaScript&nbsp;· Node.js&nbsp;· HTML5&nbsp;· CSS3&nbsp;· Git&nbsp;· GitHub&nbsp;· VS&nbsp;Code&nbsp;· IntelliJ&nbsp;IDEA</sub>
 
 </div>
 
@@ -155,8 +148,8 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; GitHub em números</h3>
 
-<img height="165" src="assets/externas/estatisticas.svg" alt="Estatísticas do GitHub de Jeferson" />
-<img height="165" src="assets/externas/linguagens.svg" alt="Linguagens mais usadas" />
+<img src="assets/externas/estatisticas.svg" alt="Estatísticas do GitHub de Jeferson" />
+<img src="assets/externas/linguagens.svg" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -174,7 +167,7 @@ Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">Link
 
 <br/>
 
-<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses 4:13</b>
+<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses&nbsp;4:13</b>
 
 <img src="assets/externas/onda-rodape.svg" width="100%" alt="" />
 
