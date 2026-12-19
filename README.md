@@ -72,7 +72,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://modelcontextprotocol.io" target="_blank" title="MCP (Model Context Protocol)"><img src="assets/ic-mcp.svg" height="44" alt="MCP (Model Context Protocol)" title="MCP (Model Context Protocol)" /></a>
 
-<sub>Cypress&nbsp;· Selenium&nbsp;· Appium&nbsp;· Cucumber (BDD / Gherkin)&nbsp;· Postman&nbsp;· GitHub Actions&nbsp;· Claude&nbsp;· GitHub Copilot&nbsp;· Skills&nbsp;· Agentes de IA&nbsp;· MCP</sub>
+<sub>Cypress&nbsp;· Selenium&nbsp;· Appium&nbsp;· Cucumber&nbsp;(BDD&nbsp;/&nbsp;Gherkin)&nbsp;· Postman&nbsp;· GitHub&nbsp;Actions&nbsp;· Claude&nbsp;· GitHub&nbsp;Copilot&nbsp;· Skills&nbsp;· Agentes&nbsp;de&nbsp;IA&nbsp;· MCP</sub>
 
 <br/>
 
@@ -84,7 +84,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://www.salesforce.com" target="_blank" title="Salesforce"><img src="assets/ic-salesforce.svg" height="44" alt="Salesforce" title="Salesforce" /></a>
 
-<sub>Oracle SQL&nbsp;· SAP (ECC / COMM)&nbsp;· Salesforce</sub>
+<sub>Oracle&nbsp;SQL&nbsp;· SAP&nbsp;(ECC&nbsp;/&nbsp;COMM)&nbsp;· Salesforce</sub>
 
 <br/>
 
@@ -102,7 +102,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://gohorseprocess.wordpress.com/" target="_blank" title="Go Horse"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f40e.png" height="44" alt="Go Horse" title="Go Horse" /></a>
 
-<sub>Jira&nbsp;· Confluence&nbsp;· Octane (OpenText)&nbsp;· Scrum&nbsp;· Kanban&nbsp;· Go Horse</sub>
+<sub>Jira&nbsp;· Confluence&nbsp;· Octane&nbsp;(OpenText)&nbsp;· Scrum&nbsp;· Kanban&nbsp;· Go&nbsp;Horse</sub>
 
 <br/>
 
@@ -124,7 +124,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://www.jetbrains.com/idea/" target="_blank" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea&theme=dark" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA" /></a>
 
-<sub>JavaScript&nbsp;· Node.js&nbsp;· HTML5&nbsp;· CSS3&nbsp;· Git&nbsp;· GitHub&nbsp;· VS Code&nbsp;· IntelliJ IDEA</sub>
+<sub>JavaScript&nbsp;· Node.js&nbsp;· HTML5&nbsp;· CSS3&nbsp;· Git&nbsp;· GitHub&nbsp;· VS&nbsp;Code&nbsp;· IntelliJ&nbsp;IDEA</sub>
 
 </div>
 
@@ -167,7 +167,7 @@ Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">Link
 
 <br/>
 
-<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses 4:13</b>
+<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses&nbsp;4:13</b>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,30:7aa2f7,65:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
 
