@@ -1,0 +1,62 @@
+# Guarda uma cópia de cada imagem externa do README dentro do repositório
+# (pasta assets/externas) e confere toda semana se alguma caiu.
+# Se algo der errado, abre um aviso (issue) aqui no repositório, e o GitHub
+# manda e-mail. As cópias antigas continuam no perfil enquanto isso.
+name: Imagens do README
+
+on:
+  schedule:
+    - cron: "0 12 * * 1"   # toda segunda-feira, 9h de Brasília
+  workflow_dispatch:
+  push:
+    paths:
+      - README.md
+      - .github/imagens-externas.json
+      - .github/scripts/atualizar_imagens.py
+      - .github/workflows/imagens-do-readme.yml
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: imagens-do-readme-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Baixar e conferir as imagens
+        run: python3 .github/scripts/atualizar_imagens.py "$RUNNER_TEMP/problemas.md"
+
+      - name: Salvar as cópias novas
+        run: |
+          if [ -n "$(git status --porcelain assets/externas)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/externas
+            git commit -m "Atualiza cópias das imagens do README"
+            git push
+          else
+            echo "Nenhuma imagem mudou."
+          fi
+
+      - name: Avisar se alguma imagem tiver problema
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titulo="Imagens do README com problema"
+          aberta=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number')
+          if [ -s "$RUNNER_TEMP/problemas.md" ]; then
+            corpo=$(printf 'A verificação de %s encontrou isto:\n\n%s\n\nO que fazer: se o site voltar, este aviso some sozinho na próxima verificação. Se não voltar, troque a imagem por outra ou por um arquivo próprio em assets/.\n' "$(date -u +%d/%m/%Y)" "$(cat "$RUNNER_TEMP/problemas.md")")
+            if [ -n "$aberta" ]; then
+              gh issue comment "$aberta" --body "$corpo"
+            else
+              gh issue create --title "$titulo" --body "$corpo"
+            fi
+          elif [ -n "$aberta" ]; then
+            gh issue close "$aberta" --comment "Todas as imagens voltaram ao normal."
+          fi
