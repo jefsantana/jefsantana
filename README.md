@@ -19,13 +19,20 @@
 
 <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed%20Light%20Skin%20Tone.png" height="38" align="absmiddle" alt="" />&nbsp; Sobre mim</h3>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="140" alt="Pessoa programando" />
-<br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&center=true&vCenter=true&lines=Analista+de+Testes+QA+na+NTT+DATA;Automa%C3%A7%C3%A3o+de+testes+com+agentes+e+skills;Cen%C3%A1rios+em+Gherkin%2C+steps+automatizados;Qualidade+antes+do+bug+chegar+em+produ%C3%A7%C3%A3o" alt="Analista de Testes QA" />
-</div>
+<table>
+<tr>
+<td width="180" valign="middle" align="center">
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="160" alt="Pessoa programando" />
+</td>
+<td valign="middle">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA;Automa%C3%A7%C3%A3o+de+testes+com+agentes+e+skills;Cen%C3%A1rios+em+Gherkin%2C+steps+automatizados;Qualidade+antes+do+bug+chegar+em+produ%C3%A7%C3%A3o" alt="Sobre mim" />
 
 Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>garantia de qualidade em ambiente ágil</b>. Trabalho junto ao time nos processos de entrega de melhorias, correções e abertura de bugs — sempre buscando enxergar qualidade além do código.
+
+</td>
+</tr>
+</table>
 
 <br/>
 
@@ -72,7 +79,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://modelcontextprotocol.io" target="_blank" title="MCP (Model Context Protocol)"><img src="assets/ic-mcp.svg" height="44" alt="MCP (Model Context Protocol)" title="MCP (Model Context Protocol)" /></a>
 
-<sub>Cypress&nbsp;· Selenium&nbsp;· Appium&nbsp;· Cucumber&nbsp;(BDD&nbsp;/&nbsp;Gherkin)&nbsp;· Postman&nbsp;· GitHub&nbsp;Actions&nbsp;· Claude&nbsp;· GitHub&nbsp;Copilot&nbsp;· Skills&nbsp;· Agentes&nbsp;de&nbsp;IA&nbsp;· MCP</sub>
+<sub>Cypress&nbsp;&nbsp;·&nbsp; Selenium&nbsp;&nbsp;·&nbsp; Appium&nbsp;&nbsp;·&nbsp; Cucumber&nbsp;(BDD&nbsp;/&nbsp;Gherkin)&nbsp;&nbsp;·&nbsp; Postman&nbsp;&nbsp;·&nbsp; GitHub&nbsp;Actions&nbsp;&nbsp;·&nbsp; Claude&nbsp;&nbsp;·&nbsp; GitHub&nbsp;Copilot&nbsp;&nbsp;·&nbsp; Skills&nbsp;&nbsp;·&nbsp; Agentes&nbsp;de&nbsp;IA&nbsp;&nbsp;·&nbsp; MCP</sub>
 
 <br/>
 
@@ -84,7 +91,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://www.salesforce.com" target="_blank" title="Salesforce"><img src="assets/ic-salesforce.svg" height="44" alt="Salesforce" title="Salesforce" /></a>
 
-<sub>Oracle&nbsp;SQL&nbsp;· SAP&nbsp;(ECC&nbsp;/&nbsp;COMM)&nbsp;· Salesforce</sub>
+<sub>Oracle&nbsp;SQL&nbsp;&nbsp;·&nbsp; SAP&nbsp;(ECC&nbsp;/&nbsp;COMM)&nbsp;&nbsp;·&nbsp; Salesforce</sub>
 
 <br/>
 
@@ -102,7 +109,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://gohorseprocess.wordpress.com/" target="_blank" title="Go Horse"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f40e.png" height="44" alt="Go Horse" title="Go Horse" /></a>
 
-<sub>Jira&nbsp;· Confluence&nbsp;· Octane&nbsp;(OpenText)&nbsp;· Scrum&nbsp;· Kanban&nbsp;· Go&nbsp;Horse</sub>
+<sub>Jira&nbsp;&nbsp;·&nbsp; Confluence&nbsp;&nbsp;·&nbsp; Octane&nbsp;(OpenText)&nbsp;&nbsp;·&nbsp; Scrum&nbsp;&nbsp;·&nbsp; Kanban&nbsp;&nbsp;·&nbsp; Go&nbsp;Horse</sub>
 
 <br/>
 
@@ -124,7 +131,7 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 &nbsp;&nbsp;
 <a href="https://www.jetbrains.com/idea/" target="_blank" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea&theme=dark" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA" /></a>
 
-<sub>JavaScript&nbsp;· Node.js&nbsp;· HTML5&nbsp;· CSS3&nbsp;· Git&nbsp;· GitHub&nbsp;· VS&nbsp;Code&nbsp;· IntelliJ&nbsp;IDEA</sub>
+<sub>JavaScript&nbsp;&nbsp;·&nbsp; Node.js&nbsp;&nbsp;·&nbsp; HTML5&nbsp;&nbsp;·&nbsp; CSS3&nbsp;&nbsp;·&nbsp; Git&nbsp;&nbsp;·&nbsp; GitHub&nbsp;&nbsp;·&nbsp; VS&nbsp;Code&nbsp;&nbsp;·&nbsp; IntelliJ&nbsp;IDEA</sub>
 
 </div>
 
@@ -148,8 +155,8 @@ Transformo ideias em soluções. Atuo com <b>automação de testes</b> e <b>gara
 
 <h3><img src="assets/ic-stats.svg" height="26" align="absmiddle" alt="" />&nbsp; GitHub em números</h3>
 
-<img src="https://github-stats-extended.vercel.app/api?username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Estatísticas do GitHub de Jeferson" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jefsantana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&text_color=c0caf5&langs_count=8" alt="Linguagens mais usadas" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="Estatísticas do GitHub de Jeferson" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jefsantana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&text_color=c0caf5&langs_count=8" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -167,7 +174,7 @@ Me chame no <a href="https://www.linkedin.com/in/jeferson-santana-machado/">Link
 
 <br/>
 
-<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses&nbsp;4:13</b>
+<i>"Tudo posso Naquele que me fortalece."</i> — <b>Filipenses 4:13</b>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,30:7aa2f7,65:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
 
