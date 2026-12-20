@@ -22,8 +22,8 @@
                     values='m0,22.5 h0 ; m0,22.5 h520 ; m0,22.5 h520 ; m0,22.5 h0' keyTimes='0;0.65641025641026;0.83589743589744;1' />
                     </path>
     <text font-family='"Fira Code", monospace' fill='#7AA2F7' font-size='20'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
+        dominant-baseline='auto'
+        x='0%' text-anchor='start'
         letter-spacing='normal'>
         <textPath xlink:href='#path0'>
             Analista de Testes QA na NTT DATA
@@ -36,8 +36,8 @@
                     values='m0,22.5 h0 ; m0,22.5 h520 ; m0,22.5 h520 ; m0,22.5 h0' keyTimes='0;0.65641025641026;0.83589743589744;1' />
                     </path>
     <text font-family='"Fira Code", monospace' fill='#7AA2F7' font-size='20'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
+        dominant-baseline='auto'
+        x='0%' text-anchor='start'
         letter-spacing='normal'>
         <textPath xlink:href='#path1'>
             Automação de testes com agentes e skills
@@ -50,8 +50,8 @@
                     values='m0,22.5 h0 ; m0,22.5 h520 ; m0,22.5 h520 ; m0,22.5 h0' keyTimes='0;0.65641025641026;0.83589743589744;1' />
                     </path>
     <text font-family='"Fira Code", monospace' fill='#7AA2F7' font-size='20'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
+        dominant-baseline='auto'
+        x='0%' text-anchor='start'
         letter-spacing='normal'>
         <textPath xlink:href='#path2'>
             Cenários em Gherkin, steps automatizados
@@ -64,8 +64,8 @@
                     values='m0,22.5 h0 ; m0,22.5 h520 ; m0,22.5 h520 ; m0,22.5 h0' keyTimes='0;0.65641025641026;0.83589743589744;1' />
                     </path>
     <text font-family='"Fira Code", monospace' fill='#7AA2F7' font-size='20'
-        dominant-baseline='middle'
-        x='50%' text-anchor='middle'
+        dominant-baseline='auto'
+        x='0%' text-anchor='start'
         letter-spacing='normal'>
         <textPath xlink:href='#path3'>
             Qualidade antes do bug chegar em produção
