@@ -1,0 +1,127 @@
+{
+  "externas_permitidas": [
+    "https://komarev.com/ghpvc/"
+  ],
+  "imagens": [
+    {
+      "arquivo": "onda-topo.svg",
+      "url": "https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,35:302b63,70:7aa2f7,100:24243e&height=100&section=header"
+    },
+    {
+      "arquivo": "badge-analista-qa.svg",
+      "url": "https://img.shields.io/badge/Analista%20de%20Testes%20QA-0f0c29?style=for-the-badge&logo=testinglibrary&logoColor=7aa2f7"
+    },
+    {
+      "arquivo": "badge-automacao-ia.svg",
+      "url": "https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20com%20IA-0f0c29?style=for-the-badge&logo=anthropic&logoColor=bb9af7"
+    },
+    {
+      "arquivo": "badge-bdd-apis.svg",
+      "url": "https://img.shields.io/badge/BDD%20%26%20APIs-0f0c29?style=for-the-badge&logo=cucumber&logoColor=9ece6a"
+    },
+    {
+      "arquivo": "icone-linkedin.svg",
+      "url": "https://skillicons.dev/icons?i=linkedin&theme=dark"
+    },
+    {
+      "arquivo": "icone-instagram.svg",
+      "url": "https://skillicons.dev/icons?i=instagram&theme=dark"
+    },
+    {
+      "arquivo": "icone-gmail.svg",
+      "url": "https://skillicons.dev/icons?i=gmail&theme=dark"
+    },
+    {
+      "arquivo": "icone-github.svg",
+      "url": "https://skillicons.dev/icons?i=github&theme=dark"
+    },
+    {
+      "arquivo": "emoji-hand-with-fingers-splayed.png",
+      "url": "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed%20Light%20Skin%20Tone.png"
+    },
+    {
+      "arquivo": "emoji-man-technologist.png",
+      "url": "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png"
+    },
+    {
+      "arquivo": "texto-digitando.svg",
+      "url": "https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=700&color=7AA2F7&width=520&height=45&lines=Analista+de+Testes+QA+na+NTT+DATA;Automa%C3%A7%C3%A3o+de+testes+com+agentes+e+skills;Cen%C3%A1rios+em+Gherkin%2C+steps+automatizados;Qualidade+antes+do+bug+chegar+em+produ%C3%A7%C3%A3o"
+    },
+    {
+      "arquivo": "emoji-writing-hand.png",
+      "url": "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Writing%20Hand%20Light%20Skin%20Tone.png"
+    },
+    {
+      "arquivo": "divisoria.svg",
+      "url": "https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:7aa2f7,100:24243e&height=3"
+    },
+    {
+      "arquivo": "emoji-man-mechanic.png",
+      "url": "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Mechanic%20Light%20Skin%20Tone.png"
+    },
+    {
+      "arquivo": "icone-cypress.svg",
+      "url": "https://skillicons.dev/icons?i=cypress&theme=dark"
+    },
+    {
+      "arquivo": "icone-selenium.svg",
+      "url": "https://skillicons.dev/icons?i=selenium&theme=dark"
+    },
+    {
+      "arquivo": "icone-postman.svg",
+      "url": "https://skillicons.dev/icons?i=postman&theme=dark"
+    },
+    {
+      "arquivo": "icone-githubactions.svg",
+      "url": "https://skillicons.dev/icons?i=githubactions&theme=dark"
+    },
+    {
+      "arquivo": "emoji-cavalo.png",
+      "url": "https://github.githubassets.com/images/icons/emoji/unicode/1f40e.png"
+    },
+    {
+      "arquivo": "icone-js.svg",
+      "url": "https://skillicons.dev/icons?i=js&theme=dark"
+    },
+    {
+      "arquivo": "icone-nodejs.svg",
+      "url": "https://skillicons.dev/icons?i=nodejs&theme=dark"
+    },
+    {
+      "arquivo": "icone-html.svg",
+      "url": "https://skillicons.dev/icons?i=html&theme=dark"
+    },
+    {
+      "arquivo": "icone-css.svg",
+      "url": "https://skillicons.dev/icons?i=css&theme=dark"
+    },
+    {
+      "arquivo": "icone-git.svg",
+      "url": "https://skillicons.dev/icons?i=git&theme=dark"
+    },
+    {
+      "arquivo": "icone-vscode.svg",
+      "url": "https://skillicons.dev/icons?i=vscode&theme=dark"
+    },
+    {
+      "arquivo": "icone-idea.svg",
+      "url": "https://skillicons.dev/icons?i=idea&theme=dark"
+    },
+    {
+      "arquivo": "emoji-man-student.png",
+      "url": "https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Student%20Light%20Skin%20Tone.png"
+    },
+    {
+      "arquivo": "estatisticas.svg",
+      "url": "https://github-stats-extended.vercel.app/api?username=jefsantana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5"
+    },
+    {
+      "arquivo": "linguagens.svg",
+      "url": "https://github-stats-extended.vercel.app/api/top-langs/?username=jefsantana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=7aa2f7&text_color=c0caf5&langs_count=8"
+    },
+    {
+      "arquivo": "onda-rodape.svg",
+      "url": "https://capsule-render.vercel.app/api?type=waving&color=0:24243e,30:7aa2f7,65:302b63,100:0f0c29&height=120&section=footer"
+    }
+  ]
+}
